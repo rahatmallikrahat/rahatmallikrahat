@@ -7,7 +7,7 @@
 <p align="center">💬 Ask me about Web Development & JavaScript</p>
 <p align="center">⚡ Fun fact Code, Coffee, Repeat!</p>
 
-<h1 align="center">📈 GitHub Stats</h1>
+<!-- <h1 align="center">📈 GitHub Stats</h1>
 
 <p align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=developermansournassarofficial&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Streak">
@@ -42,5 +42,5 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/developermansournassarofficial/developermansournassarofficial/output/github-contribution-grid-snake-dark.svg" alt="GitHub Snake Animation" />
 </p>
-
+ -->
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
